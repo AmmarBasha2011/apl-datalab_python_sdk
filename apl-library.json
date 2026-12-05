@@ -1,0 +1,20 @@
+{
+  "name": "datalab_python_sdk",
+  "package": "datalab-python-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة datalab_python_sdk — مكتبة datalab_sdk للغة APL للغة APL",
+  "description": "مكتبة datalab_sdk للغة APL. كلمات عربية للغة APL تلف حزمة datalab_sdk.",
+  "entry": "datalab_python_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datalab-python-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datalab_python_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datalab_python_sdk"
+}
